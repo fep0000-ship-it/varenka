@@ -1068,5 +1068,84 @@ const products = [
     images: [
       "images/balls-6-silver/1.jpg", "images/balls-6-silver/2.jpg"
     ]
-  }
+  },
+    // --- МАЛЫШКИ-КРУГЛЯШКИ ---
+  {
+    id: 80,
+    category: "Набор 9 маленьких ёлочных игрушек",
+    name: "Малышка-кругляшка (Сиреневая)",
+    price: "500 ₽",
+    description: "Маленькая елочная игрушка-кругляш с пожеланием. Цветная изнанка и много тепла внутри. Отличный мини-сувенир!",
+    images: [
+      "images/small-ball-1/main1.jpg", "images/small-ball-1/main2.jpg",
+      "images/small-ball-1/1.jpg", "images/small-ball-1/2.jpg",
+      "images/small-ball-1/3.jpg", "images/small-ball-1/4.jpg",
+      "images/small-ball-1/5.jpg"
+    ]
+  },
+  {
+    id: 81,
+    category: "Набор 9 маленьких ёлочных игрушек",
+    name: "Малышка-кругляшка (Серебряная)",
+    price: "500 ₽",
+    description: "Маленькая елочная игрушка-кругляш с пожеланием. Цветная изнанка и много тепла внутри. Отличный мини-сувенир!",
+    images: [
+      "images/small-ball-2/main1.jpg", "images/small-ball-2/main2.jpg",
+      "images/small-ball-2/1.jpg", "images/small-ball-2/2.jpg",
+      "images/small-ball-2/3.jpg", "images/small-ball-2/4.jpg",
+      "images/small-ball-2/5.jpg"
+    ]
+  },
+  {
+    id: 82,
+    category: "Набор 9 маленьких ёлочных игрушек",
+    name: "Малышка-кругляшка (Красная)",
+    price: "500 ₽",
+    description: "Маленькая елочная игрушка-кругляш с пожеланием. Цветная изнанка и много тепла внутри. Отличный мини-сувенир!",
+    images: [
+      "images/small-ball-3/main1.jpg", "images/small-ball-3/main2.jpg",
+      "images/small-ball-3/1.jpg", "images/small-ball-3/2.jpg",
+      "images/small-ball-3/3.jpg", "images/small-ball-3/4.jpg",
+      "images/small-ball-3/5.jpg"
+    ]
+  },
+  {
+    id: 83,
+    category: "Набор 9 маленьких ёлочных игрушек",
+    name: "Малышка-кругляшка (Синяя)",
+    price: "500 ₽",
+    description: "Маленькая елочная игрушка-кругляш с пожеланием. Цветная изнанка и много тепла внутри. Отличный мини-сувенир!",
+    images: [
+      "images/small-ball-6/main1.jpg",
+      "images/small-ball-6/1.jpg", "images/small-ball-6/2.jpg",
+      "images/small-ball-6/3.jpg", "images/small-ball-6/4.jpg",
+      "images/small-ball-6/5.jpg"
+    ]
+  },
+  {
+    id: 84,
+    category: "Набор 9 маленьких ёлочных игрушек",
+    name: "Малышка-кругляшка (Зеленая)",
+    price: "500 ₽",
+    description: "Маленькая елочная игрушка-кругляш с пожеланием. Цветная изнанка и много тепла внутри. Отличный мини-сувенир!",
+    images: [
+      "images/small-ball-6/main1.jpg",
+      "images/small-ball-6/1.jpg", "images/small-ball-6/2.jpg",
+      "images/small-ball-6/3.jpg", "images/small-ball-6/4.jpg",
+      "images/small-ball-6/5.jpg"
+    ]
+  },
+  {
+    id: 85,
+    category: "Набор 9 маленьких ёлочных игрушек",
+    name: "Малышка-кругляшка (Золотая)",
+    price: "500 ₽",
+    description: "Маленькая елочная игрушка-кругляш с пожеланием. Цветная изнанка и много тепла внутри. Отличный мини-сувенир!",
+    images: [
+      "images/small-ball-6/main1.jpg",
+      "images/small-ball-6/1.jpg", "images/small-ball-6/2.jpg",
+      "images/small-ball-6/3.jpg", "images/small-ball-6/4.jpg",
+      "images/small-ball-6/5.jpg"
+    ]
+  },
 ];
