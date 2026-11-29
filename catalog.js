@@ -140,7 +140,7 @@ function showMedia(src) {
 } else {
     collectionLink.innerHTML = "";
 }
-
+}
 // Функция перехода к конкретной коллекции (по ID товаров)
 function filterByCollection(idsString) {
   modal.style.display = "none";
