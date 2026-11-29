@@ -1145,7 +1145,7 @@ const products = [
       "images/small-ball-6/main1.jpg",
       "images/small-ball-6/2.jpg",
       "images/small-ball-6/3.jpg", "images/small-ball-6/4.jpg",
-      "images/small-ball-6/5.jpg,images/small-ball-6/6.jpg"
+      "images/small-ball-6/5.jpg, images/small-ball-6/6.jpg"
     ]
   },
 ];
