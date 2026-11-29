@@ -12,7 +12,7 @@ const captionText = document.getElementById("caption");
 const closeBtn = document.querySelector(".close");
 const prevBtn = document.querySelector(".prev");
 const nextBtn = document.querySelector(".next");
-const collectionLink = document.getElementById("collectionLink"); // Новая кнопка
+const collectionLink = document.getElementById("collectionLink");
 
 let currentImages = [];
 let currentIndex = 0;
@@ -99,7 +99,7 @@ function openModal(product) {
   currentImages = product.images;
   currentIndex = 0;
   modal.style.display = "block";
-  showMedia(currentImages[currentIndex]); // Новая функция
+  modalImg.src = currentImages[currentIndex];
   captionText.innerHTML = product.name;
   
   if (product.linkedIds) {
@@ -109,38 +109,6 @@ function openModal(product) {
   }
 }
 
-// Новая функция для показа картинки или видео
-function showMedia(src) {
-  const isVideo = src.toLowerCase().endsWith('.mp4') || src.toLowerCase().endsWith('.webm');
-  
-  if (isVideo) {
-    modalImg.style.display = "none"; // Скрываем картинку
-    let videoEl = document.getElementById("modalVideo");
-    if (!videoEl) {
-      videoEl = document.createElement("video");
-      videoEl.id = "modalVideo";
-      videoEl.className = "modal-content";
-      videoEl.controls = true;
-      videoEl.autoplay = true;
-      modal.insertBefore(videoEl, document.querySelector(".close").nextSibling);
-    }
-    videoEl.src = src;
-    videoEl.style.display = "block";
-  } else {
-    const videoEl = document.getElementById("modalVideo");
-    if (videoEl) videoEl.style.display = "none";
-    modalImg.style.display = "block";
-    modalImg.src = src;
-  }
-}
-  
-  // Проверяем, есть ли у товара коллекция
-  if (product.linkedIds) {
-    collectionLink.innerHTML = `<button class="btn-collection" onclick="filterByCollection('${product.linkedIds}')">Собрать полную коллекцию</button>`;
-} else {
-    collectionLink.innerHTML = "";
-}
-}
 // Функция перехода к конкретной коллекции (по ID товаров)
 function filterByCollection(idsString) {
   modal.style.display = "none";
@@ -150,51 +118,38 @@ function filterByCollection(idsString) {
   render(collectionProducts);
   document.querySelector(".catalog-header h1").textContent = "Выбранная коллекция";
 }
-// Закрытие
+
+// Закрытие модального окна
 closeBtn.onclick = () => modal.style.display = "none";
 modal.onclick = (e) => { if (e.target === modal) modal.style.display = "none"; };
 
-// Листание
+// Листание фото
 prevBtn.onclick = () => {
   currentIndex = (currentIndex > 0) ? currentIndex - 1 : currentImages.length - 1;
-  showMedia(currentImages[currentIndex]);
+  modalImg.src = currentImages[currentIndex];
 };
 nextBtn.onclick = () => {
   currentIndex = (currentIndex < currentImages.length - 1) ? currentIndex + 1 : 0;
-  showMedia(currentImages[currentIndex]);
+  modalImg.src = currentImages[currentIndex];
 };
 
-// Поддержка ссылки вида catalog.html?cat=...
+// Поддержка ссылки вида catalog.html?cat=Гирлянды
 const params = new URLSearchParams(location.search);
 const catParam = params.get("cat");
 
 if (catParam) {
-  // Приводим искомое слово к нижнему регистру для надежности
   const searchWord = catParam.toLowerCase();
-
-  // 1. Ищем кнопку фильтра, в которой есть это слово
   const buttons = document.querySelectorAll(".filter-btn");
-  let activeBtnFound = false;
-
+  
   buttons.forEach(btn => {
-    // Если в тексте кнопки есть наше слово (например, "Снежинки" в "Елочные игрушки снежинки")
     if (btn.textContent.toLowerCase().includes(searchWord)) {
       document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
       btn.classList.add("active");
-      activeBtnFound = true;
     }
   });
 
-  // 2. Фильтруем товары по вхождению слова в категорию
   const filtered = products.filter(p => p.category.toLowerCase().includes(searchWord));
-  
-  if (filtered.length > 0) {
-    render(filtered);
-  } else {
-    // Если ничего не нашли по этому слову, показываем всё (чтобы страница не была пустой)
-    render(products);
-  }
+  render(filtered.length > 0 ? filtered : products);
 } else {
-  // Если параметров нет, показываем все товары
   render(products);
 }
