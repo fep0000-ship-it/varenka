@@ -1080,7 +1080,7 @@ const products = [
       "images/small-ball-1/main1.jpg", "images/small-ball-1/main2.jpg",
       "images/small-ball-1/2.jpg",
       "images/small-ball-1/3.jpg", "images/small-ball-1/4.jpg",
-      "images/small-ball-1/5.jpg, images/small-ball-1/6.jpg"
+      "images/small-ball-1/5.jpg, "images/small-ball-1/6.jpg"
     ]
   },
   {
@@ -1093,7 +1093,7 @@ const products = [
       "images/small-ball-2/main1.jpg", "images/small-ball-2/main2.jpg",
       "images/small-ball-2/2.jpg",
       "images/small-ball-2/3.jpg", "images/small-ball-2/4.jpg",
-      "images/small-ball-2/5.jpg, images/small-ball-2/6.jpg"
+      "images/small-ball-2/5.jpg, "images/small-ball-2/6.jpg"
     ]
   },
   {
@@ -1106,7 +1106,7 @@ const products = [
       "images/small-ball-3/main1.jpg", "images/small-ball-3/main2.jpg",
       "images/small-ball-3/2.jpg",
       "images/small-ball-3/3.jpg", "images/small-ball-3/4.jpg",
-      "images/small-ball-3/5.jpg, images/small-ball-3/6.jpg"
+      "images/small-ball-3/5.jpg, "images/small-ball-3/6.jpg"
     ]
   },
   {
@@ -1119,7 +1119,7 @@ const products = [
       "images/small-ball-4/main1.jpg",
       "images/small-ball-4/2.jpg",
       "images/small-ball-4/3.jpg", "images/small-ball-4/4.jpg",
-      "images/small-ball-4/5.jpg, images/small-ball-4/6.jpg"
+      "images/small-ball-4/5.jpg, "images/small-ball-4/6.jpg"
     ]
   },
   {
@@ -1132,7 +1132,7 @@ const products = [
       "images/small-ball-5/main1.jpg",
       "images/small-ball-5/2.jpg",
       "images/small-ball-5/3.jpg", "images/small-ball-5/4.jpg",
-      "images/small-ball-5/5.jpg, images/small-ball-5/6.jpg"
+      "images/small-ball-5/5.jpg, "images/small-ball-5/6.jpg"
     ]
   },
   {
@@ -1145,7 +1145,7 @@ const products = [
       "images/small-ball-6/main1.jpg",
       "images/small-ball-6/2.jpg",
       "images/small-ball-6/3.jpg", "images/small-ball-6/4.jpg",
-      "images/small-ball-6/5.jpg, images/small-ball-6/6.jpg"
+      "images/small-ball-6/5.jpg, "images/small-ball-6/6.jpg"
     ]
   },
 ];
