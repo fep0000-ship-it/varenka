@@ -219,3 +219,11 @@ footer a { color: #f2ece2; text-decoration: underline; }
   font-weight: normal !important;
   margin: 0 !important;
 }
+#modalVideo {
+  margin: 5% auto;
+  display: block;
+  max-width: 80%;
+  max-height: 75vh;
+  border-radius: 8px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
