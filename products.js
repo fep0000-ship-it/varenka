@@ -156,7 +156,8 @@ const products = [
       "images/snowflake-1/3.jpg",
       "images/snowflake-1/4.jpg",
       "images/snowflake-1/5.jpg",
-      "images/snowflake-1/6.jpg"
+      "images/snowflake-1/6.jpg",
+      "images/video-1.mp4"
     ]
   },
   {
@@ -173,7 +174,8 @@ const products = [
       "images/snowflake-2/3.jpg",
       "images/snowflake-2/4.jpg",
       "images/snowflake-2/5.jpg",
-      "images/snowflake-2/6.jpg"
+      "images/snowflake-2/6.jpg",
+      "images/video-1.mp4"
     ]
   },
   {
@@ -190,7 +192,8 @@ const products = [
       "images/snowflake-3/3.jpg",
       "images/snowflake-3/4.jpg",
       "images/snowflake-3/5.jpg",
-      "images/snowflake-3/6.jpg"
+      "images/snowflake-3/6.jpg",
+      "images/video-1.mp4"
     ]
   },
   {
@@ -207,7 +210,8 @@ const products = [
       "images/snowflake-4/3.jpg",
       "images/snowflake-4/4.jpg",
       "images/snowflake-4/5.jpg",
-      "images/snowflake-4/6.jpg"
+      "images/snowflake-4/6.jpg",
+      "images/video-1.mp4"
     ]
   },
   {
@@ -224,7 +228,8 @@ const products = [
       "images/snowflake-5/3.jpg",
       "images/snowflake-5/4.jpg",
       "images/snowflake-5/5.jpg",
-      "images/snowflake-5/6.jpg"
+      "images/snowflake-5/6.jpg",
+      "images/video-1.mp4"
     ]
   },
   {
@@ -241,7 +246,8 @@ const products = [
       "images/snowflake-6/3.jpg",
       "images/snowflake-6/4.jpg",
       "images/snowflake-6/5.jpg",
-      "images/snowflake-6/6.jpg"
+      "images/snowflake-6/6.jpg",
+      "images/video-1.mp4"
     ]
   },
   {
@@ -258,7 +264,8 @@ const products = [
       "images/snowflake-7/3.jpg",
       "images/snowflake-7/4.jpg",
       "images/snowflake-7/5.jpg",
-      "images/snowflake-7/6.jpg"
+      "images/snowflake-7/6.jpg",
+      "images/video-1.mp4"
     ]
   },
   {
@@ -275,7 +282,8 @@ const products = [
       "images/snowflake-8/3.jpg",
       "images/snowflake-8/4.jpg",
       "images/snowflake-8/5.jpg",
-      "images/snowflake-8/6.jpg"
+      "images/snowflake-8/6.jpg",
+      "images/video-1.mp4"
     ]
   },
   {
@@ -292,7 +300,8 @@ const products = [
       "images/snowflake-9/3.jpg",
       "images/snowflake-9/4.jpg",
       "images/snowflake-9/5.jpg",
-      "images/snowflake-9/6.jpg"
+      "images/snowflake-9/6.jpg",
+      "images/video-1.mp4"
     ]
   },
   {
@@ -309,7 +318,8 @@ const products = [
       "images/snowflake-10/3.jpg",
       "images/snowflake-10/4.jpg",
       "images/snowflake-10/5.jpg",
-      "images/snowflake-10/6.jpg"
+      "images/snowflake-10/6.jpg",
+      "images/video-1.mp4"
     ]
   },
   {
@@ -326,7 +336,8 @@ const products = [
       "images/snowflake-11/3.jpg",
       "images/snowflake-11/4.jpg",
       "images/snowflake-11/5.jpg",
-      "images/snowflake-11/6.jpg"
+      "images/snowflake-11/6.jpg",
+      "images/video-1.mp4"
     ]
   },
   {
@@ -343,7 +354,8 @@ const products = [
       "images/snowflake-12/3.jpg",
       "images/snowflake-12/4.jpg",
       "images/snowflake-12/5.jpg",
-      "images/snowflake-12/6.jpg"
+      "images/snowflake-12/6.jpg",
+      "images/video-1.mp4"
     ]
   },
   {
@@ -360,7 +372,8 @@ const products = [
       "images/snowflake-13/3.jpg",
       "images/snowflake-13/4.jpg",
       "images/snowflake-13/5.jpg",
-      "images/snowflake-13/6.jpg"
+      "images/snowflake-13/6.jpg",
+      "images/video-1.mp4"
     ]
   },
     // --- ПОДСВЕЧНИКИ ---
@@ -381,7 +394,8 @@ const products = [
       "images/candle-silver-1/5.jpg",
       "images/candle-silver-1/6.jpg",
       "images/candle-silver-1/7.jpg",
-      "images/candle-silver-1/8.jpg"
+      "images/candle-silver-1/8.jpg",
+      "images/video-3.mp4"
     ]
   },
   {
@@ -400,7 +414,8 @@ const products = [
       "images/candle-silver-2/5.jpg",
       "images/candle-silver-2/6.jpg",
       "images/candle-silver-2/7.jpg",
-      "images/candle-silver-2/8.jpg"
+      "images/candle-silver-2/8.jpg",
+      "images/video-3.mp4"
     ]
   },
   {
@@ -419,7 +434,8 @@ const products = [
       "images/candle-silver-3/5.jpg",
       "images/candle-silver-3/6.jpg",
       "images/candle-silver-3/7.jpg",
-      "images/candle-silver-3/8.jpg"
+      "images/candle-silver-3/8.jpg",
+      "images/video-3.mp4"
     ]
   },
   {
@@ -438,7 +454,8 @@ const products = [
       "images/candle-silver-4/5.jpg",
       "images/candle-silver-4/6.jpg",
       "images/candle-silver-4/7.jpg",
-      "images/candle-silver-4/8.jpg"
+      "images/candle-silver-4/8.jpg",
+      "images/video-3.mp4"
     ]
   },
   {
@@ -457,7 +474,8 @@ const products = [
       "images/candle-silver-5/5.jpg",
       "images/candle-silver-5/6.jpg",
       "images/candle-silver-5/7.jpg",
-      "images/candle-silver-5/8.jpg"
+      "images/candle-silver-5/8.jpg",
+      "images/video-3.mp4"
     ]
   },
 
@@ -478,7 +496,8 @@ const products = [
       "images/candle-gold-1/5.jpg",
       "images/candle-gold-1/6.jpg",
       "images/candle-gold-1/7.jpg",
-      "images/candle-gold-1/8.jpg"
+      "images/candle-gold-1/8.jpg",
+      "images/video-3.mp4"
     ]
   },
   {
@@ -497,7 +516,8 @@ const products = [
       "images/candle-gold-2/5.jpg",
       "images/candle-gold-2/6.jpg",
       "images/candle-gold-2/7.jpg",
-      "images/candle-gold-2/8.jpg"
+      "images/candle-gold-2/8.jpg",
+      "images/video-3.mp4"
     ]
   },
   {
@@ -516,7 +536,8 @@ const products = [
       "images/candle-gold-3/5.jpg",
       "images/candle-gold-3/6.jpg",
       "images/candle-gold-3/7.jpg",
-      "images/candle-gold-3/8.jpg"
+      "images/candle-gold-3/8.jpg",
+      "images/video-3.mp4"
     ]
   },
   {
@@ -535,7 +556,8 @@ const products = [
       "images/candle-gold-4/5.jpg",
       "images/candle-gold-4/6.jpg",
       "images/candle-gold-4/7.jpg",
-      "images/candle-gold-4/8.jpg"
+      "images/candle-gold-4/8.jpg",
+      "images/video-3.mp4"
     ]
   },
   {
@@ -554,7 +576,8 @@ const products = [
       "images/candle-gold-5/5.jpg",
       "images/candle-gold-5/6.jpg",
       "images/candle-gold-5/7.jpg",
-      "images/candle-gold-5/8.jpg"
+      "images/candle-gold-5/8.jpg",
+      "images/video-3.mp4"
     ]
   },
   {
@@ -573,7 +596,8 @@ const products = [
       "images/candle-gold-6/5.jpg",
       "images/candle-gold-6/6.jpg",
       "images/candle-gold-6/7.jpg",
-      "images/candle-gold-6/8.jpg"
+      "images/candle-gold-6/8.jpg",
+      "images/video-3.mp4"
     ]
   },
   {
@@ -592,7 +616,8 @@ const products = [
       "images/candle-gold-7/5.jpg",
       "images/candle-gold-7/6.jpg",
       "images/candle-gold-7/7.jpg",
-      "images/candle-gold-7/8.jpg"
+      "images/candle-gold-7/8.jpg",
+      "images/video-3.mp4"
     ]
   },
     // --- ЁЛОЧНЫЕ ШАРЫ ---
@@ -605,7 +630,8 @@ const products = [
    description: "Готовый подарочный набор ёлочных игрушек из эпоксидной смолы. Данный набор из 3 шаров. Полная линейка размеров: 3, 4 и 6 шаров. Нажмите кнопку, чтобы посмотреть всю коллекцию в этом дизайне.",
     linkedIds: "45, 47",
     images: [
-      "images/balls-3-blue/1.jpg", "images/balls-3-blue/4.jpg"
+      "images/balls-3-blue/1.jpg", "images/balls-3-blue/4.jpg",
+      "images/video-1.mp4"
     ]
   },
 {
@@ -616,7 +642,8 @@ const products = [
     description: "Готовый подарочный набор ёлочных игрушек из эпоксидной смолы. Данный набор из 3 шаров. Полная линейка размеров: 3 и 4 шаров. Нажмите кнопку, чтобы посмотреть всю коллекцию в этом дизайне.",
     linkedIds: "39",
     images: [
-      "images/balls-3-blue/2.jpg", "images/balls-3-blue/4.jpg"
+      "images/balls-3-blue/2.jpg", "images/balls-3-blue/4.jpg",
+      "images/video-1.mp4"
     ]
   },
 {
@@ -627,7 +654,8 @@ const products = [
     description: "Готовый подарочный набор ёлочных игрушек из эпоксидной смолы. Данный набор из 3 шаров. Полная линейка размеров: 3 и 6 шаров. Нажмите кнопку, чтобы посмотреть всю коллекцию в этом дизайне.",
     linkedIds: "43",
     images: [
-      "images/balls-3-blue/3.jpg", "images/balls-3-blue/4.jpg"
+      "images/balls-3-blue/3.jpg", "images/balls-3-blue/4.jpg",
+      "images/video-1.mp4"
     ]
   },
   {
@@ -638,7 +666,8 @@ const products = [
     description: "Готовый подарочный набор ёлочных игрушек из эпоксидной смолы. Данный набор из 4 шаров. Полная линейка размеров: 4 и 6 шаров. Нажмите кнопку, чтобы посмотреть всю коллекцию в этом дизайне.",
     linkedIds: "40",
     images: [
-      "images/balls-4-blue/1.jpg", "images/balls-4-blue/3.jpg"
+      "images/balls-4-blue/1.jpg", "images/balls-4-blue/3.jpg",
+      "images/video-1.mp4"
     ]
   },
  {
@@ -649,7 +678,8 @@ const products = [
     description: "Готовый подарочный набор ёлочных игрушек из эпоксидной смолы. Данный набор из 4 шаров. Полная линейка размеров: 3 и 4 шаров. Нажмите кнопку, чтобы посмотреть всю коллекцию в этом дизайне.",
     linkedIds: "36",
     images: [
-      "images/balls-4-blue/2.jpg", "images/balls-4-blue/3.jpg"
+      "images/balls-4-blue/2.jpg", "images/balls-4-blue/3.jpg",
+      "images/video-1.mp4"
     ]
   },
   {
@@ -660,7 +690,8 @@ const products = [
     description: "Большой подарочный набор ёлочных игрушек из эпоксидной смолы. Данный набор из 6 шаров. Полная линейка размеров: 4 и 6 шаров. Нажмите кнопку, чтобы посмотреть всю коллекцию в этом дизайне.",
     linkedIds: "38",
     images: [
-      "images/balls-6-blue/1.jpg", "images/balls-6-blue/10.jpg"
+      "images/balls-6-blue/1.jpg", "images/balls-6-blue/10.jpg",
+      "images/video-1.mp4"
     ]
   },
 {
@@ -670,7 +701,8 @@ const products = [
     price: "1100 ₽",
     description: "Уникальный подарочный набор ёлочных игрушек из эпоксидной смолы. Этот дизайн выпускается только в количестве 6 штук. Если вам нужна большая композиция, обратите внимание на другие цветовые решения в нашем каталоге (наборы по 3, 4 и 6 шаров).",
     images: [
-      "images/balls-6-blue/2.jpg", "images/balls-6-blue/10.jpg"
+      "images/balls-6-blue/2.jpg", "images/balls-6-blue/10.jpg",
+      "images/video-1.mp4"
     ]
   },
 {
@@ -680,7 +712,8 @@ const products = [
     price: "1100 ₽",
     description: "Уникальный подарочный набор ёлочных игрушек из эпоксидной смолы. Этот дизайн выпускается только в количестве 6 штук. Если вам нужна большая композиция, обратите внимание на другие цветовые решения в нашем каталоге (наборы по 3, 4 и 6 шаров).",
     images: [
-      "images/balls-6-blue/3.jpg", "images/balls-6-blue/10.jpg"
+      "images/balls-6-blue/3.jpg", "images/balls-6-blue/10.jpg",
+      "images/video-1.mp4"
     ]
   },
 {
@@ -691,7 +724,8 @@ const products = [
     description: "Большой подарочный набор ёлочных игрушек из эпоксидной смолы. Данный набор из 6 шаров. Полная линейка размеров: 3 и 6 шаров. Нажмите кнопку, чтобы посмотреть всю коллекцию в этом дизайне.",
     linkedIds: "37",
     images: [
-      "images/balls-6-blue/4.jpg", "images/balls-6-blue/10.jpg"
+      "images/balls-6-blue/4.jpg", "images/balls-6-blue/10.jpg",
+      "images/video-1.mp4"
     ]
   },
 {
@@ -701,7 +735,8 @@ const products = [
     price: "1100 ₽",
     description: "Уникальный подарочный набор ёлочных игрушек из эпоксидной смолы. Этот дизайн выпускается только в количестве 6 штук. Если вам нужна большая композиция, обратите внимание на другие цветовые решения в нашем каталоге (наборы по 3, 4 и 6 шаров).",
     images: [
-      "images/balls-6-blue/5.jpg", "images/balls-6-blue/10.jpg"
+      "images/balls-6-blue/5.jpg", "images/balls-6-blue/10.jpg",
+      "images/video-1.mp4"
     ]
   },
 {
@@ -712,7 +747,8 @@ const products = [
     description: "Большой подарочный набор ёлочных игрушек из эпоксидной смолы. Данный набор из 6 шаров. Полная линейка размеров: 3 и 6 шаров. Нажмите кнопку, чтобы посмотреть всю коллекцию в этом дизайне.",
     linkedIds: "35, 47",
     images: [
-      "images/balls-6-blue/6.jpg", "images/balls-6-blue/10.jpg"
+      "images/balls-6-blue/6.jpg", "images/balls-6-blue/10.jpg",
+      "images/video-1.mp4"
     ]
   },
 {
@@ -722,7 +758,8 @@ const products = [
     price: "1100 ₽",
     description: "Уникальный подарочный набор ёлочных игрушек из эпоксидной смолы. Этот дизайн выпускается только в количестве 6 штук. Если вам нужна большая композиция, обратите внимание на другие цветовые решения в нашем каталоге (наборы по 3, 4 и 6 шаров).",
     images: [
-      "images/balls-6-blue/7.jpg", "images/balls-6-blue/10.jpg"
+      "images/balls-6-blue/7.jpg", "images/balls-6-blue/10.jpg",
+      "images/video-1.mp4"
     ]
   },
 {
@@ -733,7 +770,8 @@ const products = [
     description: "Большой подарочный набор ёлочных игрушек из эпоксидной смолы. Данный набор из 6 шаров. Полная линейка размеров: 3 и 6 шаров. Нажмите кнопку, чтобы посмотреть всю коллекцию в этом дизайне.",
     linkedIds: "35, 45",
     images: [
-      "images/balls-6-blue/8.jpg", "images/balls-6-blue/10.jpg"
+      "images/balls-6-blue/8.jpg", "images/balls-6-blue/10.jpg",
+      "images/video-1.mp4"
     ]
   },
 {
@@ -743,7 +781,8 @@ const products = [
     price: "1100 ₽",
     description: "Уникальный подарочный набор ёлочных игрушек из эпоксидной смолы. Этот дизайн выпускается только в количестве 6 штук. Если вам нужна большая композиция, обратите внимание на другие цветовые решения в нашем каталоге (наборы по 3, 4 и 6 шаров).",
     images: [
-      "images/balls-6-blue/9.jpg", "images/balls-6-blue/10.jpg"
+      "images/balls-6-blue/9.jpg", "images/balls-6-blue/10.jpg",
+      "images/video-1.mp4"
     ]
   },
 
@@ -756,7 +795,8 @@ const products = [
      description: "Готовый подарочный набор ёлочных игрушек из эпоксидной смолы. Данный набор из 3 шаров. Полная линейка размеров: 3 и 6 шаров. Нажмите кнопку, чтобы посмотреть всю коллекцию в этом дизайне.",
     linkedIds: "50",
     images: [
-      "images/balls-3-gold/1.jpg", "images/balls-3-gold/2.jpg"
+      "images/balls-3-gold/1.jpg", "images/balls-3-gold/2.jpg",
+      "images/video-1.mp4"
     ]
   },
   {
@@ -767,7 +807,8 @@ const products = [
     description: "Большой подарочный набор ёлочных игрушек из эпоксидной смолы. Данный набор из 6 шаров. Полная линейка размеров: 3 и 6 шаров. Нажмите кнопку, чтобы посмотреть всю коллекцию в этом дизайне.",
     linkedIds: "49",
     images: [
-      "images/balls-6-gold/1.jpg", "images/balls-6-gold/2.jpg"
+      "images/balls-6-gold/1.jpg", "images/balls-6-gold/2.jpg",
+      "images/video-1.mp4"
     ]
   },
 
@@ -780,7 +821,8 @@ const products = [
      description: "Готовый подарочный набор ёлочных игрушек из эпоксидной смолы. Данный набор из 3 шаров. Полная линейка размеров: 3 и 6 шаров. Нажмите кнопку, чтобы посмотреть всю коллекцию в этом дизайне.",
     linkedIds: "55",
     images: [
-      "images/balls-3-green/1.jpg", "images/balls-3-green/3.jpg"
+      "images/balls-3-green/1.jpg", "images/balls-3-green/3.jpg",
+      "images/video-1.mp4"
     ]
   },
 {
@@ -791,7 +833,8 @@ const products = [
     description: "Готовый подарочный набор ёлочных игрушек из эпоксидной смолы. Данный набор из 3 шаров. Полная линейка размеров: 3 и 6 шаров. Нажмите кнопку, чтобы посмотреть всю коллекцию в этом дизайне.",
     linkedIds: "54",
     images: [
-      "images/balls-3-green/2.jpg", "images/balls-3-green/3.jpg"
+      "images/balls-3-green/2.jpg", "images/balls-3-green/3.jpg",
+      "images/video-1.mp4"
     ]
   },
   {
@@ -801,7 +844,8 @@ const products = [
     price: "750 ₽",
    description: "Уникальный подарочный набор ёлочных игрушек из эпоксидной смолы. Этот дизайн выпускается только в количестве 4 штук. Если вам нужна большая композиция, обратите внимание на другие цветовые решения в нашем каталоге (наборы по 3, 4 и 6 шаров).",
     images: [
-      "images/balls-4-green/1.jpg", "images/balls-4-green/2.jpg"
+      "images/balls-4-green/1.jpg", "images/balls-4-green/2.jpg",
+      "images/video-1.mp4"
     ]
   },
   {
@@ -812,7 +856,8 @@ const products = [
     description: "Большой подарочный набор ёлочных игрушек из эпоксидной смолы. Данный набор из 6 шаров. Полная линейка размеров: 3 и 6 шаров. Нажмите кнопку, чтобы посмотреть всю коллекцию в этом дизайне.",
     linkedIds: "52",
     images: [
-      "images/balls-6-green/1.jpg", "images/balls-6-green/3.jpg"
+      "images/balls-6-green/1.jpg", "images/balls-6-green/3.jpg",
+      "images/video-1.mp4"
     ]
   }, 
   {
@@ -823,7 +868,8 @@ const products = [
     description: "Большой подарочный набор ёлочных игрушек из эпоксидной смолы. Данный набор из 6 шаров. Полная линейка размеров: 3 и 6 шаров. Нажмите кнопку, чтобы посмотреть всю коллекцию в этом дизайне.",
     linkedIds: "51",
     images: [
-      "images/balls-6-green/2.jpg", "images/balls-6-green/3.jpg"
+      "images/balls-6-green/2.jpg", "images/balls-6-green/3.jpg",
+      "images/video-1.mp4"
     ]
   },
 
@@ -836,7 +882,8 @@ const products = [
     description: "Готовый подарочный набор ёлочных игрушек из эпоксидной смолы. Данный набор из 3 шаров. Полная линейка размеров: 3 и 6 шаров. Нажмите кнопку, чтобы посмотреть всю коллекцию в этом дизайне.",
     linkedIds: "67",
     images: [
-      "images/balls-3-red/1.jpg", "images/balls-3-red/7.jpg"
+      "images/balls-3-red/1.jpg", "images/balls-3-red/7.jpg",
+      "images/video-1.mp4"
     ]
   },
   {
@@ -847,7 +894,8 @@ const products = [
     description: "Готовый подарочный набор ёлочных игрушек из эпоксидной смолы. Данный набор из 3 шаров. Полная линейка размеров: 3 и 6 шаров. Нажмите кнопку, чтобы посмотреть всю коллекцию в этом дизайне.",
     linkedIds: "70",
     images: [
-      "images/balls-3-red/2.jpg", "images/balls-3-red/7.jpg"
+      "images/balls-3-red/2.jpg", "images/balls-3-red/7.jpg",
+      "images/video-1.mp4"
     ]
   },
 {
@@ -858,7 +906,8 @@ const products = [
     description: "Готовый подарочный набор ёлочных игрушек из эпоксидной смолы. Данный набор из 3 шаров. Полная линейка размеров: 3 и 6 шаров. Нажмите кнопку, чтобы посмотреть всю коллекцию в этом дизайне.",
     linkedIds: "65",
     images: [
-      "images/balls-3-red/3.jpg", "images/balls-3-red/7.jpg"
+      "images/balls-3-red/3.jpg", "images/balls-3-red/7.jpg",
+      "images/video-1.mp4"
     ]
   },
 {
@@ -869,7 +918,8 @@ const products = [
     description: "Готовый подарочный набор ёлочных игрушек из эпоксидной смолы. Данный набор из 3 шаров. Полная линейка размеров: 3 и 6 шаров. Нажмите кнопку, чтобы посмотреть всю коллекцию в этом дизайне.",
     linkedIds: "69",
     images: [
-      "images/balls-3-red/4.jpg", "images/balls-3-red/7.jpg"
+      "images/balls-3-red/4.jpg", "images/balls-3-red/7.jpg",
+      "images/video-1.mp4"
     ]
   },
 {
@@ -880,7 +930,8 @@ const products = [
     description: "Готовый подарочный набор ёлочных игрушек из эпоксидной смолы. Данный набор из 3 шаров. Полная линейка размеров: 3 и 4 шаров. Нажмите кнопку, чтобы посмотреть всю коллекцию в этом дизайне.",
     linkedIds: "63",
     images: [
-      "images/balls-3-red/5.jpg", "images/balls-3-red/7.jpg"
+      "images/balls-3-red/5.jpg", "images/balls-3-red/7.jpg",
+      "images/video-1.mp4"
     ]
   },
 {
@@ -891,7 +942,8 @@ const products = [
     description: "Готовый подарочный набор ёлочных игрушек из эпоксидной смолы. Данный набор из 3 шаров. Полная линейка размеров: 3, 4 и 6 шаров. Нажмите кнопку, чтобы посмотреть всю коллекцию в этом дизайне.",
     linkedIds: "62, 66",
     images: [
-      "images/balls-3-red/6.jpg", "images/balls-3-red/7.jpg"
+      "images/balls-3-red/6.jpg", "images/balls-3-red/7.jpg",
+      "images/video-1.mp4"
     ]
   },
   {
@@ -902,7 +954,8 @@ const products = [
     description: "Готовый подарочный набор ёлочных игрушек из эпоксидной смолы. Данный набор из 4 шаров. Полная линейка размеров: 3, 4 и 6 шаров. Нажмите кнопку, чтобы посмотреть всю коллекцию в этом дизайне.",
     linkedIds: "61, 66",
     images: [
-      "images/balls-4-red/1.jpg", "images/balls-4-red/4.jpg"
+      "images/balls-4-red/1.jpg", "images/balls-4-red/4.jpg",
+      "images/video-1.mp4"
     ]
   },
 {
@@ -913,7 +966,8 @@ const products = [
     description: "Готовый подарочный набор ёлочных игрушек из эпоксидной смолы. Данный набор из 4 шаров. Полная линейка размеров: 3 и 4 шаров. Нажмите кнопку, чтобы посмотреть всю коллекцию в этом дизайне.",
     linkedIds: "60",
     images: [
-      "images/balls-4-red/2.jpg", "images/balls-4-red/4.jpg"
+      "images/balls-4-red/2.jpg", "images/balls-4-red/4.jpg",
+      "images/video-1.mp4"
     ]
   },
 {
@@ -923,7 +977,8 @@ const products = [
     price: "750 ₽",
     description: "Уникальный подарочный набор ёлочных игрушек из эпоксидной смолы. Этот дизайн выпускается только в количестве 4 штук. Если вам нужна большая композиция, обратите внимание на другие цветовые решения в нашем каталоге (наборы по 3, 4 и 6 шаров).",
     images: [
-      "images/balls-4-red/3.jpg", "images/balls-4-red/4.jpg"
+      "images/balls-4-red/3.jpg", "images/balls-4-red/4.jpg",
+      "images/video-1.mp4"
     ]
   },
   {
@@ -934,7 +989,8 @@ const products = [
     description: "Большой подарочный набор ёлочных игрушек из эпоксидной смолы. Данный набор из 6 шаров. Полная линейка размеров: 3 и 6 шаров. Нажмите кнопку, чтобы посмотреть всю коллекцию в этом дизайне.",
     linkedIds: "58",
     images: [
-      "images/balls-6-red/1.jpg", "images/balls-6-red/7.jpg"
+      "images/balls-6-red/1.jpg", "images/balls-6-red/7.jpg",
+      "images/video-1.mp4"
     ]
   },
   {
@@ -945,7 +1001,8 @@ const products = [
     description: "Большой подарочный набор ёлочных игрушек из эпоксидной смолы. Данный набор из 6 шаров. Полная линейка размеров: 3, 4 и 6 шаров. Нажмите кнопку, чтобы посмотреть всю коллекцию в этом дизайне.",
     linkedIds: "61, 62",
     images: [
-      "images/balls-6-red/2.jpg", "images/balls-6-red/7.jpg"
+      "images/balls-6-red/2.jpg", "images/balls-6-red/7.jpg",
+      "images/video-1.mp4"
     ]
   },
 {
@@ -956,7 +1013,8 @@ const products = [
     description: "Большой подарочный набор ёлочных игрушек из эпоксидной смолы. Данный набор из 6 шаров. Полная линейка размеров: 3 и 6 шаров. Нажмите кнопку, чтобы посмотреть всю коллекцию в этом дизайне.",
     linkedIds: "56",
     images: [
-      "images/balls-6-red/3.jpg", "images/balls-6-red/7.jpg"
+      "images/balls-6-red/3.jpg", "images/balls-6-red/7.jpg",
+      "images/video-1.mp4"
     ]
   },
 {
@@ -966,7 +1024,8 @@ const products = [
     price: "1100 ₽",
     description: "Уникальный подарочный набор ёлочных игрушек из эпоксидной смолы. Этот дизайн выпускается только в количестве 4 штук. Если вам нужна большая композиция, обратите внимание на другие цветовые решения в нашем каталоге (наборы по 3, 4 и 6 шаров).",
     images: [
-      "images/balls-6-red/4.jpg", "images/balls-6-red/7.jpg"
+      "images/balls-6-red/4.jpg", "images/balls-6-red/7.jpg",
+      "images/video-1.mp4"
     ]
   },
 {
@@ -977,7 +1036,8 @@ const products = [
     description: "Большой подарочный набор ёлочных игрушек из эпоксидной смолы. Данный набор из 6 шаров. Полная линейка размеров: 3 и 6 шаров. Нажмите кнопку, чтобы посмотреть всю коллекцию в этом дизайне.",
     linkedIds: "59",
     images: [
-      "images/balls-6-red/5.jpg", "images/balls-6-red/7.jpg"
+      "images/balls-6-red/5.jpg", "images/balls-6-red/7.jpg",
+      "images/video-1.mp4"
     ]
   },{
     id: 70,
@@ -987,7 +1047,8 @@ const products = [
     description: "Большой подарочный набор ёлочных игрушек из эпоксидной смолы. Данный набор из 6 шаров. Полная линейка размеров: 3 и 6 шаров. Нажмите кнопку, чтобы посмотреть всю коллекцию в этом дизайне.",
     linkedIds: "57",
     images: [
-      "images/balls-6-red/6.jpg", "images/balls-6-red/7.jpg"
+      "images/balls-6-red/6.jpg", "images/balls-6-red/7.jpg",
+      "images/video-1.mp4"
     ]
   },
 
@@ -1000,7 +1061,8 @@ const products = [
     description: "Готовый подарочный набор ёлочных игрушек из эпоксидной смолы. Данный набор из 3 шаров. Полная линейка размеров: 3 и 4 шаров. Нажмите кнопку, чтобы посмотреть всю коллекцию в этом дизайне.",
     linkedIds: "73, 74, 76",
     images: [
-      "images/balls-3-silver/1.jpg", "images/balls-3-silver/4.jpg"
+      "images/balls-3-silver/1.jpg", "images/balls-3-silver/4.jpg",
+      "images/video-1.mp4"
     ]
   },
  {
@@ -1011,7 +1073,8 @@ const products = [
     description: "Готовый подарочный набор ёлочных игрушек из эпоксидной смолы. Данный набор из 3 шаров. Полная линейка размеров: 3, 4 и 6 шаров. Нажмите кнопку, чтобы посмотреть всю коллекцию в этом дизайне.",
     linkedIds: "75, 77",
     images: [
-      "images/balls-3-silver/2.jpg", "images/balls-3-silver/4.jpg"
+      "images/balls-3-silver/2.jpg", "images/balls-3-silver/4.jpg",
+      "images/video-1.mp4"
     ]
   },
  {
@@ -1022,7 +1085,8 @@ const products = [
     description: "Готовый подарочный набор ёлочных игрушек из эпоксидной смолы. Данный набор из 3 шаров. Полная линейка размеров: 3 и 4 шаров. Нажмите кнопку, чтобы посмотреть всю коллекцию в этом дизайне.",
     linkedIds: "71, 74, 76",
     images: [
-      "images/balls-3-silver/3.jpg", "images/balls-3-silver/4.jpg"
+      "images/balls-3-silver/3.jpg", "images/balls-3-silver/4.jpg",
+      "images/video-1.mp4"
     ]
   },
   {
@@ -1033,7 +1097,8 @@ const products = [
     description: "Готовый подарочный набор ёлочных игрушек из эпоксидной смолы. Данный набор из 4 шаров. Полная линейка размеров: 3 и 4 шаров. Нажмите кнопку, чтобы посмотреть всю коллекцию в этом дизайне.",
     linkedIds: "71, 73, 76",
     images: [
-      "images/balls-4-silver/1.jpg", "images/balls-4-silver/4.jpg"
+      "images/balls-4-silver/1.jpg", "images/balls-4-silver/4.jpg",
+      "images/video-1.mp4"
     ]
   },
 {
@@ -1044,7 +1109,8 @@ const products = [
     description: "Готовый подарочный набор ёлочных игрушек из эпоксидной смолы. Данный набор из 4 шаров. Полная линейка размеров: 3, 4 и 6 шаров. Нажмите кнопку, чтобы посмотреть всю коллекцию в этом дизайне.",
     linkedIds: "72,77",
     images: [
-      "images/balls-4-silver/2.jpg", "images/balls-4-silver/4.jpg"
+      "images/balls-4-silver/2.jpg", "images/balls-4-silver/4.jpg",
+      "images/video-1.mp4"
     ]
   },
 {
@@ -1055,7 +1121,8 @@ const products = [
     description: "Готовый подарочный набор ёлочных игрушек из эпоксидной смолы. Данный набор из 4 шаров. Полная линейка размеров: 3 и 4 шаров. Нажмите кнопку, чтобы посмотреть всю коллекцию в этом дизайне.",
     linkedIds: "71, 73, 74",
     images: [
-      "images/balls-4-silver/3.jpg", "images/balls-4-silver/4.jpg"
+      "images/balls-4-silver/3.jpg", "images/balls-4-silver/4.jpg",
+      "images/video-1.mp4"
     ]
   },
   {
@@ -1066,7 +1133,8 @@ const products = [
     description: "Большой подарочный набор ёлочных игрушек из эпоксидной смолы. Данный набор из 6 шаров. Полная линейка размеров: 3, 4 и 6 шаров. Нажмите кнопку, чтобы посмотреть всю коллекцию в этом дизайне.",
     linkedIds: "72,75",
     images: [
-      "images/balls-6-silver/1.jpg", "images/balls-6-silver/2.jpg"
+      "images/balls-6-silver/1.jpg", "images/balls-6-silver/2.jpg",
+      "images/video-1.mp4"
     ]
   },
     // --- МАЛЫШКИ-КРУГЛЯШКИ ---
@@ -1084,7 +1152,8 @@ const products = [
       "images/small-ball-1/3.jpg",
       "images/small-ball-1/4.jpg",
       "images/small-ball-1/5.jpg",
-      "images/small-ball-1/6.jpg"
+      "images/small-ball-1/6.jpg",
+      "images/video-2.mp4"
     ]
   },
   {
@@ -1097,7 +1166,8 @@ const products = [
       "images/small-ball-2/main1.jpg", "images/small-ball-2/main2.jpg",
       "images/small-ball-2/2.jpg",
       "images/small-ball-2/3.jpg", "images/small-ball-2/4.jpg",
-      "images/small-ball-2/5.jpg", "images/small-ball-2/6.jpg"
+      "images/small-ball-2/5.jpg", "images/small-ball-2/6.jpg",
+      "images/video-2.mp4"
     ]
   },
   {
@@ -1110,7 +1180,8 @@ const products = [
       "images/small-ball-3/main1.jpg", "images/small-ball-3/main2.jpg",
       "images/small-ball-3/2.jpg",
       "images/small-ball-3/3.jpg", "images/small-ball-3/4.jpg",
-      "images/small-ball-3/5.jpg", "images/small-ball-3/6.jpg"
+      "images/small-ball-3/5.jpg", "images/small-ball-3/6.jpg",
+      "images/video-2.mp4"
     ]
   },
   {
@@ -1123,7 +1194,8 @@ const products = [
       "images/small-ball-4/main1.jpg",
       "images/small-ball-4/2.jpg",
       "images/small-ball-4/3.jpg", "images/small-ball-4/4.jpg",
-      "images/small-ball-4/5.jpg", "images/small-ball-4/6.jpg"
+      "images/small-ball-4/5.jpg", "images/small-ball-4/6.jpg",
+      "images/video-2.mp4"
     ]
   },
   {
@@ -1136,7 +1208,8 @@ const products = [
       "images/small-ball-5/main1.jpg",
       "images/small-ball-5/2.jpg",
       "images/small-ball-5/3.jpg", "images/small-ball-5/4.jpg",
-      "images/small-ball-5/5.jpg", "images/small-ball-5/6.jpg"
+      "images/small-ball-5/5.jpg", "images/small-ball-5/6.jpg",
+      "images/video-2.mp4"
     ]
   },
   {
@@ -1149,7 +1222,8 @@ const products = [
       "images/small-ball-6/main1.jpg",
       "images/small-ball-6/2.jpg",
       "images/small-ball-6/3.jpg", "images/small-ball-6/4.jpg",
-      "images/small-ball-6/5.jpg", "images/small-ball-6/6.jpg"
+      "images/small-ball-6/5.jpg", "images/small-ball-6/6.jpg",
+      "images/video-2.mp4"
     ]
   },
 ];
