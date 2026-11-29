@@ -1077,10 +1077,14 @@ const products = [
     price: "400 ₽",
     description: "Маленькая елочная игрушка-кругляш с пожеланием. Цветная изнанка и много тепла внутри. Отличный мини-сувенир!",
     images: [
-      "images/small-ball-1/main1.jpg", "images/small-ball-1/main2.jpg",
+      "images/small-ball-1/main1.jpg",
+      "images/small-ball-1/main2.jpg",
+      "images/small-ball-1/1.jpg",
       "images/small-ball-1/2.jpg",
-      "images/small-ball-1/3.jpg", "images/small-ball-1/4.jpg",
-      "images/small-ball-1/5.jpg", "images/small-ball-1/6.jpg"
+      "images/small-ball-1/3.jpg",
+      "images/small-ball-1/4.jpg",
+      "images/small-ball-1/5.jpg",
+      "images/small-ball-1/6.jpg"
     ]
   },
   {
