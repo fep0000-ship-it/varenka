@@ -158,11 +158,11 @@ modal.onclick = (e) => { if (e.target === modal) modal.style.display = "none"; }
 // Листание
 prevBtn.onclick = () => {
   currentIndex = (currentIndex > 0) ? currentIndex - 1 : currentImages.length - 1;
-  modalImg.src = currentImages[currentIndex];
+  showMedia(currentImages[currentIndex]);
 };
 nextBtn.onclick = () => {
   currentIndex = (currentIndex < currentImages.length - 1) ? currentIndex + 1 : 0;
-  modalImg.src = currentImages[currentIndex];
+  showMedia(currentImages[currentIndex]);
 };
 
 // Поддержка ссылки вида catalog.html?cat=...
