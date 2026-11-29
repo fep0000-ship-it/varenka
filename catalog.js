@@ -99,8 +99,40 @@ function openModal(product) {
   currentImages = product.images;
   currentIndex = 0;
   modal.style.display = "block";
-  modalImg.src = currentImages[currentIndex];
+  showMedia(currentImages[currentIndex]); // Новая функция
   captionText.innerHTML = product.name;
+  
+  if (product.linkedIds) {
+    collectionLink.innerHTML = `<button class="btn-collection" onclick="filterByCollection('${product.linkedIds}')">Собрать полную коллекцию</button>`;
+  } else {
+    collectionLink.innerHTML = "";
+  }
+}
+
+// Новая функция для показа картинки или видео
+function showMedia(src) {
+  const isVideo = src.toLowerCase().endsWith('.mp4') || src.toLowerCase().endsWith('.webm');
+  
+  if (isVideo) {
+    modalImg.style.display = "none"; // Скрываем картинку
+    let videoEl = document.getElementById("modalVideo");
+    if (!videoEl) {
+      videoEl = document.createElement("video");
+      videoEl.id = "modalVideo";
+      videoEl.className = "modal-content";
+      videoEl.controls = true;
+      videoEl.autoplay = true;
+      modal.insertBefore(videoEl, document.querySelector(".close").nextSibling);
+    }
+    videoEl.src = src;
+    videoEl.style.display = "block";
+  } else {
+    const videoEl = document.getElementById("modalVideo");
+    if (videoEl) videoEl.style.display = "none";
+    modalImg.style.display = "block";
+    modalImg.src = src;
+  }
+}
   
   // Проверяем, есть ли у товара коллекция
   if (product.linkedIds) {
