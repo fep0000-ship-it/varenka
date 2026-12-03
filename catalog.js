@@ -116,10 +116,8 @@ function openModal(product) {
 
 // Функция для показа картинки ИЛИ видео
 function showMedia(src) {
-  // Проверяем, является ли файл видео
   const isVideo = src.toLowerCase().endsWith('.mp4') || src.toLowerCase().endsWith('.webm') || src.toLowerCase().endsWith('.mov');
   
-  // Ищем или создаем тег video
   let videoEl = document.getElementById("modalVideo");
   if (!videoEl) {
     videoEl = document.createElement("video");
@@ -127,23 +125,22 @@ function showMedia(src) {
     videoEl.className = "modal-content";
     videoEl.controls = true;
     videoEl.autoplay = true;
-    videoEl.muted = true; // Отключаем звук, чтобы видео запускалось автоматически
     videoEl.loop = true;
-    videoEl.playsInline = true; // Для мобильных
+    videoEl.playsInline = true;
+    videoEl.muted = true; // <-- ДОБАВЛЕНО: без звука для автозапуска
     modal.insertBefore(videoEl, document.querySelector(".close").nextSibling);
   }
 
   if (isVideo) {
-    // Показываем видео, скрываем картинку
     modalImg.style.display = "none";
     videoEl.style.display = "block";
     videoEl.src = src;
-    videoEl.play().catch(e => console.log("Ошибка автоплея:", e));
+    // Принудительно запускаем видео (иногда браузеры игнорируют autoplay)
+    videoEl.play().catch(e => console.log("Автоплей заблокирован: ", e));
   } else {
-    // Показываем картинку, скрываем видео
     if (videoEl) {
       videoEl.style.display = "none";
-      videoEl.pause(); // Останавливаем видео, чтобы не играло в фоне
+      videoEl.pause(); 
     }
     modalImg.style.display = "block";
     modalImg.src = src;
