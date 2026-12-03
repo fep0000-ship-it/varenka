@@ -35,6 +35,8 @@ categories.forEach(cat => {
 
 // Отрисовка карточек
 function render(list) {
+  // Отрисовка карточек
+function render(list) {
   grid.innerHTML = "";
   if (list.length === 0) {
     grid.innerHTML = "<p style='color:#7a6a60'>Пока нет товаров в этой категории.</p>";
@@ -47,9 +49,9 @@ function render(list) {
     
     const mainImage = p.images[0]; 
     const secondImage = p.images[1]; 
-    // Проверяем, есть ли вторая картинка для переключения (и является ли она картинкой, а не видео)
-    const isSecondImageVideo = secondImage ? (secondImage.toLowerCase().endsWith('.mp4') || secondImage.toLowerCase().endsWith('.webm') || secondImage.toLowerCase().endsWith('.mov')) : false;
-    const hasMultipleCovers = p.images.length > 1 && !isSecondImageVideo;
+    // Просто проверяем, есть ли вообще вторая картинка. 
+    // Видео мы не ставим на обложку, поэтому эта проверка безопасна.
+    const hasMultipleCovers = p.images.length > 1;
 
     card.innerHTML = `
       <div class="photo">
@@ -67,7 +69,7 @@ function render(list) {
       </div>
     `;
 
-    // Переключение обложек (1-е и 2-е фото) на самой карточке
+    // Логика переключения двух обложек
     if (hasMultipleCovers) {
       const imgEl = card.querySelector(".card-img");
       const btnLeft = card.querySelector(".card-arrow.left");
@@ -86,7 +88,7 @@ function render(list) {
       btnLeft.onclick = switchCover;
     }
 
-    // Клик по карточке (кроме стрелочек) открывает галерею
+    // Клик по карточке открывает галерею
     card.onclick = (e) => {
       if (e.target.closest('.card-arrow')) return;
       openModal(p);
