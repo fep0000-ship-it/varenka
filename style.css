@@ -227,27 +227,26 @@ footer a { color: #f2ece2; text-decoration: underline; }
   border-radius: 8px;
   box-shadow: 0 0 20px rgba(0,0,0,0.5);
 }
-/* ===== Кнопка "Собрать полную коллекцию" (ЖЕСТКО) ===== */
+/* ===== Кнопка "Собрать полную коллекцию" ===== */
 .btn-collection {
   display: inline-block !important;
-  background-color: var(--accent) !important; /* Винный красный */
+  background-color: #a83232 !important; /* Винный красный */
   color: #ffffff !important;
   padding: 12px 30px !important;
-  border-radius: 50px !important; /* Овальная */
+  border-radius: 50px !important;
   font-size: 16px !important;
   font-family: inherit !important;
-  text-decoration: none !important;
   border: none !important;
   cursor: pointer !important;
   transition: all 0.3s ease !important;
   box-shadow: 0 4px 12px rgba(168, 50, 50, 0.25) !important;
   margin-top: 15px !important;
+  text-decoration: none !important;
 }
 
 .btn-collection:hover {
-  background-color: var(--accent-dark) !important;
+  background-color: #7a2323 !important;
   transform: translateY(-2px) !important;
-  box-shadow: 0 6px 16px rgba(168, 50, 50, 0.35) !important;
 }
 /* ===== Стрелочки на карточках ===== */
 .card-arrow {
