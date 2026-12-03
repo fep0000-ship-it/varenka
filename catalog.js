@@ -127,6 +127,7 @@ function showMedia(src) {
     videoEl.className = "modal-content";
     videoEl.controls = true;
     videoEl.autoplay = true;
+    videoEl.muted = true; // Отключаем звук, чтобы видео запускалось автоматически
     videoEl.loop = true;
     videoEl.playsInline = true; // Для мобильных
     modal.insertBefore(videoEl, document.querySelector(".close").nextSibling);
