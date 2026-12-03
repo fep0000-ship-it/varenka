@@ -1,5 +1,5 @@
 // ============================================
-// Логика каталога с галереей, коллекциями и видео
+// Логика каталога
 // ============================================
 
 const grid = document.getElementById("grid");
@@ -17,7 +17,7 @@ const collectionLink = document.getElementById("collectionLink");
 let currentImages = [];
 let currentIndex = 0;
 
-// Собираем список категорий
+// Категории
 const categories = ["Все", ...new Set(products.map(p => p.category))];
 
 // Кнопки фильтров
@@ -35,8 +35,6 @@ categories.forEach(cat => {
 
 // Отрисовка карточек
 function render(list) {
-  // Отрисовка карточек
-function render(list) {
   grid.innerHTML = "";
   if (list.length === 0) {
     grid.innerHTML = "<p style='color:#7a6a60'>Пока нет товаров в этой категории.</p>";
@@ -49,8 +47,6 @@ function render(list) {
     
     const mainImage = p.images[0]; 
     const secondImage = p.images[1]; 
-    // Просто проверяем, есть ли вообще вторая картинка. 
-    // Видео мы не ставим на обложку, поэтому эта проверка безопасна.
     const hasMultipleCovers = p.images.length > 1;
 
     card.innerHTML = `
@@ -69,7 +65,6 @@ function render(list) {
       </div>
     `;
 
-    // Логика переключения двух обложек
     if (hasMultipleCovers) {
       const imgEl = card.querySelector(".card-img");
       const btnLeft = card.querySelector(".card-arrow.left");
@@ -77,7 +72,7 @@ function render(list) {
       let showingSecond = false;
 
       const switchCover = (e) => {
-        e.stopPropagation(); // Останавливаем клик, чтобы не открылась галерея
+        e.stopPropagation();
         showingSecond = !showingSecond;
         imgEl.src = showingSecond ? secondImage : mainImage;
         btnLeft.style.display = showingSecond ? "flex" : "none";
@@ -88,7 +83,6 @@ function render(list) {
       btnLeft.onclick = switchCover;
     }
 
-    // Клик по карточке открывает галерею
     card.onclick = (e) => {
       if (e.target.closest('.card-arrow')) return;
       openModal(p);
@@ -103,51 +97,17 @@ function openModal(product) {
   currentImages = product.images;
   currentIndex = 0;
   modal.style.display = "block";
-  showMedia(currentImages[currentIndex]); // Вызываем новую функцию
+  modalImg.src = currentImages[currentIndex];
   captionText.innerHTML = product.name;
   
-  // Проверяем, есть ли у товара коллекция
   if (product.linkedIds) {
     collectionLink.innerHTML = `<button class="btn-collection" onclick="filterByCollection('${product.linkedIds}')">Собрать полную коллекцию</button>`;
   } else {
-    collectionLink.innerHTML = ""; 
+    collectionLink.innerHTML = "";
   }
 }
 
-// Функция для показа картинки ИЛИ видео
-function showMedia(src) {
-  const isVideo = src.toLowerCase().endsWith('.mp4') || src.toLowerCase().endsWith('.webm') || src.toLowerCase().endsWith('.mov');
-  
-  let videoEl = document.getElementById("modalVideo");
-  if (!videoEl) {
-    videoEl = document.createElement("video");
-    videoEl.id = "modalVideo";
-    videoEl.className = "modal-content";
-    videoEl.controls = true;
-    videoEl.autoplay = true;
-    videoEl.loop = true;
-    videoEl.playsInline = true;
-    videoEl.muted = true; // <-- ДОБАВЛЕНО: без звука для автозапуска
-    modal.insertBefore(videoEl, document.querySelector(".close").nextSibling);
-  }
-
-  if (isVideo) {
-    modalImg.style.display = "none";
-    videoEl.style.display = "block";
-    videoEl.src = src;
-    // Принудительно запускаем видео (иногда браузеры игнорируют autoplay)
-    videoEl.play().catch(e => console.log("Автоплей заблокирован: ", e));
-  } else {
-    if (videoEl) {
-      videoEl.style.display = "none";
-      videoEl.pause(); 
-    }
-    modalImg.style.display = "block";
-    modalImg.src = src;
-  }
-}
-
-// Функция перехода к конкретной коллекции (по ID товаров)
+// Коллекции
 function filterByCollection(idsString) {
   modal.style.display = "none";
   const ids = idsString.split(',').map(Number);
@@ -158,30 +118,20 @@ function filterByCollection(idsString) {
 }
 
 // Закрытие
-closeBtn.onclick = () => {
-  modal.style.display = "none";
-  const videoEl = document.getElementById("modalVideo");
-  if (videoEl) videoEl.pause();
-};
-modal.onclick = (e) => { 
-  if (e.target === modal) {
-    modal.style.display = "none";
-    const videoEl = document.getElementById("modalVideo");
-    if (videoEl) videoEl.pause();
-  }
-};
+closeBtn.onclick = () => modal.style.display = "none";
+modal.onclick = (e) => { if (e.target === modal) modal.style.display = "none"; };
 
 // Листание
 prevBtn.onclick = () => {
   currentIndex = (currentIndex > 0) ? currentIndex - 1 : currentImages.length - 1;
-  showMedia(currentImages[currentIndex]);
+  modalImg.src = currentImages[currentIndex];
 };
 nextBtn.onclick = () => {
   currentIndex = (currentIndex < currentImages.length - 1) ? currentIndex + 1 : 0;
-  showMedia(currentImages[currentIndex]);
+  modalImg.src = currentImages[currentIndex];
 };
 
-// Поддержка ссылки вида catalog.html?cat=Гирлянды
+// Умная фильтрация по ссылке
 const params = new URLSearchParams(location.search);
 const catParam = params.get("cat");
 
