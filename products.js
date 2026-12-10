@@ -1226,4 +1226,35 @@ const products = [
       "images/video-2.mp4"
     ]
   },
+    // --- ЁЛОЧКИ ДЕКОРАТИВНЫЕ ---
+  {
+    id: 86,
+    category: "Ёлочки декоративные новогодние",
+    name: "Ёлочка",
+    price: "250 ₽",
+    description: "Изящная декоративная ёлочка из гипса. Доступна в разных цветах. Листайте фото в галерее, чтобы выбрать понравившийся вариант. Напишите мне, чтобы уточнить наличие нужного цвета!",
+    images: [
+      "images/trees/1.jpg",
+      "images/trees/2.jpg",
+      "images/trees/3.jpg",
+      "images/trees/4.jpg",
+      "images/trees/5.jpg",
+      "images/trees/6.jpg",
+      "images/trees/7.jpg",
+      "images/trees/8.jpg",
+      "images/trees/9.jpg",
+      "images/trees/10.jpg,
+      "images/trees/11.jpg,
+      "images/trees/12.jpg,
+      "images/trees/13.jpg,
+      "images/trees/14.jpg,
+      "images/trees/15.jpg,
+      "images/trees/16.jpg,
+      "images/trees/17.jpg,
+      "images/trees/18.jpg,
+      "images/trees/19.jpg,
+      "images/trees/20.jpg"
+      // <-- Добавь сюда столько путей, сколько у тебя фотографий
+    ]
+  },
 ];
