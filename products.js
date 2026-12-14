@@ -1243,7 +1243,8 @@ const products = [
       "images/trees/7.jpg",
       "images/trees/8.jpg",
       "images/trees/9.jpg",
-      "images/trees/10.jpg"
+      "images/trees/10.jpg",
+      "images/trees/11.jpg"
       // <-- Добавь сюда столько путей, сколько у тебя фотографий
     ]
   },
