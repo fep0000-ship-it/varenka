@@ -1234,7 +1234,7 @@ const products = [
     price: "250 ₽",
     description: "Доступна в разных цветах. Листайте фото в галерее, чтобы выбрать понравившийся вариант. Напишите мне, чтобы уточнить наличие нужного цвета!",
     images: [
-      "images/trees/1.jpg",
+      "images/trees/0.jpg", "images/trees/1.jpg",
       "images/trees/2.jpg",
       "images/trees/3.jpg",
       "images/trees/4.jpg",
