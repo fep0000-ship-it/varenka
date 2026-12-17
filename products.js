@@ -1248,4 +1248,238 @@ const products = [
       // <-- Добавь сюда столько путей, сколько у тебя фотографий
     ]
   },
+   {
+    id: 87,
+    category: "Елочные игрушки «Снежинки»",
+    name: "Снежинки черные с белым",
+    price: "600 ₽",
+    description: "Елочные игрушки из эпоксидной смолы «Снежинки» 12 шт",
+    images: [
+      "images/snowflake-1/main1.jpg",
+      "images/snowflake-1/main2.jpg",
+      "images/snowflake-littel/1.jpg",
+      "images/snowflake-1/2.jpg",
+      "images/snowflake-1/3.jpg",
+      "images/snowflake-littel/4.jpg",
+      "images/snowflake-1/5.jpg",
+      "images/snowflake-littel/6.jpg",
+      "images/video-1.mp4"
+    ]
+  },
+  {
+    id: 88,
+    category: "Елочные игрушки «Снежинки»",
+    name: "Снежинки черные с золотом",
+    price: "600 ₽",
+    description: "Елочные игрушки из эпоксидной смолы «Снежинки» 12 шт",
+    images: [
+      "images/snowflake-2/main1.jpg",
+      "images/snowflake-2/main2.jpg",
+      "images/snowflake-littel/1.jpg",
+      "images/snowflake-2/2.jpg",
+      "images/snowflake-2/3.jpg",
+      "images/snowflake-littel/4.jpg",
+      "images/snowflake-2/5.jpg",
+      "images/snowflake-littel/6.jpg",
+      "images/video-1.mp4"
+    ]
+  },
+  {
+    id: 89,
+    category: "Елочные игрушки «Снежинки»",
+    name: "Снежинки красные с оранжевым",
+    price: "600 ₽",
+    description: "Елочные игрушки из эпоксидной смолы «Снежинки» 12 шт",
+    images: [
+      "images/snowflake-3/main1.jpg",
+      "images/snowflake-3/main2.jpg",
+      "images/snowflake-littel/1.jpg",
+      "images/snowflake-3/2.jpg",
+      "images/snowflake-3/3.jpg",
+      "images/snowflake-littel/4.jpg",
+      "images/snowflake-3/5.jpg",
+      "images/snowflake-littel/6.jpg",
+      "images/video-1.mp4"
+    ]
+  },
+  {
+    id: 90,
+    category: "Елочные игрушки «Снежинки»",
+    name: "Снежинки красные с блестками",
+    price: "600 ₽",
+    description: "Елочные игрушки из эпоксидной смолы «Снежинки» 12 шт",
+    images: [
+      "images/snowflake-4/main1.jpg",
+      "images/snowflake-4/main2.jpg",
+      "images/snowflake-littel/1.jpg",
+      "images/snowflake-4/2.jpg",
+      "images/snowflake-4/3.jpg",
+      "images/snowflake-littel/4.jpg",
+      "images/snowflake-4/5.jpg",
+      "images/snowflake-littel/6.jpg",
+      "images/video-1.mp4"
+    ]
+  },
+  {
+    id: 91,
+    category: "Елочные игрушки «Снежинки»",
+    name: "Снежинки красные с белым",
+    price: "600 ₽",
+    description: "Елочные игрушки из эпоксидной смолы «Снежинки» 12 шт",
+    images: [
+      "images/snowflake-5/main1.jpg",
+      "images/snowflake-5/main2.jpg",
+      "images/snowflake-littel/1.jpg",
+      "images/snowflake-5/2.jpg",
+      "images/snowflake-5/3.jpg",
+      "images/snowflake-littel/4.jpg",
+      "images/snowflake-5/5.jpg",
+      "images/snowflake-littel/6.jpg",
+      "images/video-1.mp4"
+    ]
+  },
+  {
+    id: 92,
+    category: "Елочные игрушки «Снежинки»",
+    name: "Снежинки синие с золотым",
+    price: "600 ₽",
+    description: "Елочные игрушки из эпоксидной смолы «Снежинки» 12 шт",
+    images: [
+      "images/snowflake-6/main1.jpg",
+      "images/snowflake-6/main2.jpg",
+      "images/snowflake-littel/1.jpg",
+      "images/snowflake-6/2.jpg",
+      "images/snowflake-6/3.jpg",
+      "images/snowflake-littel/4.jpg",
+      "images/snowflake-6/5.jpg",
+      "images/snowflake-littel/6.jpg",
+      "images/video-1.mp4"
+    ]
+  },
+  {
+    id: 93,
+    category: "Елочные игрушки «Снежинки»",
+    name: "Снежинки сиреневые с розовым",
+    price: "600 ₽",
+    description: "Елочные игрушки из эпоксидной смолы «Снежинки» 12 шт",
+    images: [
+      "images/snowflake-7/main1.jpg",
+      "images/snowflake-7/main2.jpg",
+      "images/snowflake-littel/1.jpg",
+      "images/snowflake-7/2.jpg",
+      "images/snowflake-7/3.jpg",
+      "images/snowflake-littel/4.jpg",
+      "images/snowflake-7/5.jpg",
+      "images/snowflake-littel/6.jpg",
+      "images/video-1.mp4"
+    ]
+  },
+  {
+    id: 94,
+    category: "Елочные игрушки «Снежинки»",
+    name: "Снежинки синие с блестками",
+    price: "600 ₽",
+    description: "Елочные игрушки из эпоксидной смолы «Снежинки» 12 шт",
+    images: [
+      "images/snowflake-8/main1.jpg",
+      "images/snowflake-8/main2.jpg",
+      "images/snowflake-littel/1.jpg",
+      "images/snowflake-8/2.jpg",
+      "images/snowflake-8/3.jpg",
+      "images/snowflake-littel/4.jpg",
+      "images/snowflake-8/5.jpg",
+      "images/snowflake-littel/6.jpg",
+      "images/video-1.mp4"
+    ]
+  },
+  {
+    id: 95,
+    category: "Елочные игрушки «Снежинки»",
+    name: "Снежинки синие с серебром",
+    price: "600 ₽",
+    description: "Елочные игрушки из эпоксидной смолы «Снежинки» 12 шт",
+    images: [
+      "images/snowflake-9/main1.jpg",
+      "images/snowflake-9/main2.jpg",
+      "images/snowflake-littel/1.jpg",
+      "images/snowflake-9/2.jpg",
+      "images/snowflake-9/3.jpg",
+      "images/snowflake-littel/4.jpg",
+      "images/snowflake-9/5.jpg",
+      "images/snowflake-littel/6.jpg",
+      "images/video-1.mp4"
+    ]
+  },
+  {
+    id: 96,
+    category: "Елочные игрушки «Снежинки»",
+    name: "Снежинки синие с белым",
+    price: "600 ₽",
+    description: "Елочные игрушки из эпоксидной смолы «Снежинки» 12 шт",
+    images: [
+      "images/snowflake-10/main1.jpg",
+      "images/snowflake-10/main2.jpg",
+      "images/snowflake-littel/1.jpg",
+      "images/snowflake-10/2.jpg",
+      "images/snowflake-10/3.jpg",
+      "images/snowflake-littel/4.jpg",
+      "images/snowflake-10/5.jpg",
+      "images/snowflake-littel/6.jpg",
+      "images/video-1.mp4"
+    ]
+  },
+  {
+    id: 97,
+    category: "Елочные игрушки «Снежинки»",
+    name: "Снежинки голубые с белым",
+    price: "600 ₽",
+    description: "Елочные игрушки из эпоксидной смолы «Снежинки» 12 шт",
+    images: [
+      "images/snowflake-11/main1.jpg",
+      "images/snowflake-11/main2.jpg",
+      "images/snowflake-littel/1.jpg",
+      "images/snowflake-11/2.jpg",
+      "images/snowflake-11/3.jpg",
+      "images/snowflake-littel/4.jpg",
+      "images/snowflake-11/5.jpg",
+      "images/snowflake-littel/6.jpg",
+      "images/video-1.mp4"
+    ]
+  },
+  {
+    id: 98,
+    category: "Елочные игрушки «Снежинки»",
+    name: "Снежинки зеленые с желтым",
+    price: "600 ₽",
+    description: "Елочные игрушки из эпоксидной смолы «Снежинки» 12 шт",
+    images: [
+      "images/snowflake-12/main1.jpg",
+      "images/snowflake-12/main2.jpg",
+      "images/snowflake-littel/1.jpg",
+      "images/snowflake-12/2.jpg",
+      "images/snowflake-12/3.jpg",
+      "images/snowflake-littel/4.jpg",
+      "images/snowflake-12/5.jpg",
+      "images/snowflake-littel/6.jpg",
+      "images/video-1.mp4"
+    ]
+  },
+  {
+    id: 99,
+    category: "Елочные игрушки «Снежинки»",
+    name: "Снежинки зеленые с  золотом",
+    price: "600 ₽",
+    description: "Елочные игрушки из эпоксидной смолы «Снежинки» 12 шт",
+    images: [
+      "images/snowflake-13/main1.jpg",
+      "images/snowflake-13/main2.jpg",
+      "images/snowflake-littel/1.jpg",
+      "images/snowflake-13/2.jpg",
+      "images/snowflake-13/3.jpg",
+      "images/snowflake-littel/4.jpg",
+      "images/snowflake-13/5.jpg",
+      "images/snowflake-littel/6.jpg",
+      "images/video-1.mp4"
+    ]
+  },
 ];
